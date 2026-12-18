@@ -901,10 +901,6 @@
   ],
   "cg:BTC": [
     {
-      "timestamp": "2026-11-11T09:30:12.193489+00:00",
-      "count": 3
-    },
-    {
       "timestamp": "2026-11-11T17:22:18.326360+00:00",
       "count": 3
     },
@@ -1299,13 +1295,13 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 2
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "cg:HYPE": [
-    {
-      "timestamp": "2026-10-30T05:41:00.728337+00:00",
-      "count": 3
-    },
     {
       "timestamp": "2026-10-30T11:37:19.606356+00:00",
       "count": 1
@@ -1701,13 +1697,13 @@
     {
       "timestamp": "2026-12-18T07:10:50.634833+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 5
     }
   ],
   "cg:PONS": [
-    {
-      "timestamp": "2026-09-16T06:44:30.838231+00:00",
-      "count": 5
-    },
     {
       "timestamp": "2026-09-16T12:05:44.614655+00:00",
       "count": 6
@@ -2103,6 +2099,10 @@
     {
       "timestamp": "2026-12-17T13:55:35.945207+00:00",
       "count": 4
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 8
     }
   ],
   "cg:PI": [
@@ -3777,10 +3777,6 @@
   ],
   "cg:MON": [
     {
-      "timestamp": "2026-08-17T10:02:27.741289+00:00",
-      "count": 8
-    },
-    {
       "timestamp": "2026-08-17T10:39:48.139147+00:00",
       "count": 4
     },
@@ -4175,6 +4171,10 @@
     {
       "timestamp": "2026-12-18T07:10:50.634833+00:00",
       "count": 8
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 7
     }
   ],
   "dex:solana:7SKAK7QL": [
@@ -13723,10 +13723,6 @@
   ],
   "cg:TAO": [
     {
-      "timestamp": "2026-08-23T16:58:45.278105+00:00",
-      "count": 10
-    },
-    {
       "timestamp": "2026-08-23T19:08:31.253871+00:00",
       "count": 6
     },
@@ -14120,6 +14116,10 @@
     },
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
+      "count": 4
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
       "count": 4
     }
   ],
@@ -16469,10 +16469,6 @@
   ],
   "cg:VVV": [
     {
-      "timestamp": "2026-08-19T13:14:55.971610+00:00",
-      "count": 5
-    },
-    {
       "timestamp": "2026-08-19T13:58:29.946494+00:00",
       "count": 4
     },
@@ -16867,6 +16863,10 @@
     {
       "timestamp": "2026-12-18T07:10:50.634833+00:00",
       "count": 5
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 6
     }
   ],
   "dex:solana:5rNUTV6P7ULZ8M2p83Crmdr6hJc5wFJX6Njcd8CbAYRA": [
@@ -49707,10 +49707,6 @@
   ],
   "cg:ENA": [
     {
-      "timestamp": "2026-08-22T21:49:26.272627+00:00",
-      "count": 10
-    },
-    {
       "timestamp": "2026-08-23T06:15:01.572025+00:00",
       "count": 6
     },
@@ -50105,6 +50101,10 @@
     {
       "timestamp": "2026-12-18T01:39:52.040730+00:00",
       "count": 3
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 10
     }
   ],
   "dex:solana:HXD5YL3rwv1mrHC4giBkAb1pxW6ohCQppJsxrzJZpump": [
@@ -99517,6 +99517,10 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "dex:solana:2gpJRdUYkuoJchNLbuZjJo9SssDwqE57nfb3zJiApump": [
@@ -104559,10 +104563,6 @@
   ],
   "cg:PEARL": [
     {
-      "timestamp": "2026-10-26T18:51:28.895114+00:00",
-      "count": 4
-    },
-    {
       "timestamp": "2026-10-26T22:53:52.666154+00:00",
       "count": 6
     },
@@ -104957,6 +104957,10 @@
     {
       "timestamp": "2026-12-18T01:39:52.040730+00:00",
       "count": 4
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 9
     }
   ],
   "cg:MPLX": [
@@ -118387,6 +118391,10 @@
     {
       "timestamp": "2026-11-26T19:51:11.396628+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "dex:solana:FKExXiBXL3K5Z1MhkVoE3hJsEJQkGp1gEc1MxUhdKCMS": [
@@ -119401,6 +119409,10 @@
     {
       "timestamp": "2026-12-10T10:51:41.733052+00:00",
       "count": 8
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 3
     }
   ],
   "dex:solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": [
@@ -121283,6 +121295,10 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "dex:solana:23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump": [
@@ -122251,6 +122267,10 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 2
     }
   ],
   "dex:solana:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": [
@@ -122411,6 +122431,10 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "sniper:solana:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": [
@@ -122517,6 +122541,10 @@
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
       "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
     }
   ],
   "sniper:solana:A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump": [
@@ -122570,6 +122598,72 @@
   "sniper:solana:BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1": [
     {
       "timestamp": "2026-12-18T13:47:53.291482+00:00",
+      "count": 1
+    }
+  ],
+  "dex:solana:623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "dex:solana:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "dex:solana:AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "dex:solana:5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:6f78LVRbtLVSUh5x7SoxZ5dMEhftbegfQF4tMjni6fud": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
+      "count": 1
+    }
+  ],
+  "sniper:solana:HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG": [
+    {
+      "timestamp": "2026-12-18T18:26:12.594531+00:00",
       "count": 1
     }
   ]
